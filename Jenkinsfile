@@ -106,7 +106,7 @@ pipeline {
                     <h3>Performance Test Summary</h3>
                     <p><b>Total Requests:</b> ${env.TOTAL}</p>
                     <p><b>Successful Requests:</b> ${env.SUCCESS}</p>
-                    <p>Check detailed report in Jenkins.</p>
+                    <p>Check detailed report in Jenkins. Hi friends</p>
                     """,
                     to: "manishas@ivavsys.com",
                     mimeType: 'text/html'
